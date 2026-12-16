@@ -10,6 +10,8 @@ displacement history — ready for modal analysis.
 
 📖 [**Documentation**](https://pyidi.readthedocs.io/en/latest/index.html)
 
+Developed at [Ladisk](https://www.ladisk.si), the Laboratory for Dynamics of Machines and Structures, University of Ljubljana, Faculty of Mechanical Engineering. For research and industrial collaboration, see [Work with us](https://www.ladisk.si/?what=incfl&flnm=industry_en.php); more open-source tools: [ladisk.si software](https://www.ladisk.si/?what=incfl&flnm=software.php).
+
 ## Installation
 
 ```bash
